@@ -77,6 +77,11 @@ I am a vibe coder from Karachi, Pakistan. I learn by building: I start with an i
 <a href="https://www.tiktok.com/@hafizibrahimsuriya"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-1e2327?style=for-the-badge&logo=tiktok&logoColor=C9A36B"></a>
 <a href="https://www.youtube.com/channel/UCiwixhS00nm93TUzTSEZN0w"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-1e2327?style=for-the-badge&logo=youtube&logoColor=C9A36B"></a>
 <a href="https://github.com/HafizIbrahimSuriya"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1e2327?style=for-the-badge&logo=github&logoColor=C9A36B"></a>
+<a href="https://www.linkedin.com/in/hafizibrahimsuriya/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1e2327?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0M5QTM2QiI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIvPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8%2BPHBhdGggZD0iTTkgOWg0djJjLjgtMS40IDIuMy0yLjIgNC0yLjIgMyAwIDQgMiA0IDVWMjFoLTR2LTZjMC0xLjUtLjUtMi40LTEuOS0yLjRTMTMgMTMuNSAxMyAxNXY2SDl6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://devpost.com/hafizibrahimsuriya"><img alt="Devpost" src="https://img.shields.io/badge/Devpost-1e2327?style=for-the-badge&logo=devpost&logoColor=C9A36B"></a>
+<a href="https://dev.to/hafizibrahimsuriya"><img alt="DEV.to" src="https://img.shields.io/badge/DEV.to-1e2327?style=for-the-badge&logo=devdotto&logoColor=C9A36B"></a>
+<a href="https://x.com/HafizIbrahimDev"><img alt="X" src="https://img.shields.io/badge/X-1e2327?style=for-the-badge&logo=x&logoColor=C9A36B"></a>
+<a href="https://www.reddit.com/user/hafizibrahimsuriya/"><img alt="Reddit" src="https://img.shields.io/badge/Reddit-1e2327?style=for-the-badge&logo=reddit&logoColor=C9A36B"></a>
 
 ![Footer](https://capsule-render.vercel.app/api?type=transparent&height=120&section=footer&text=Keep%20building.%20Keep%20learning.&fontSize=22&fontColor=C9A36B&fontAlignY=60)
 
